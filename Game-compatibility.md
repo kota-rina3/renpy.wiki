@@ -9,7 +9,7 @@
 |Doki Doki Literature Club!|心跳文学部|✓|已修复兼容性问题。导入游戏时也把chaaracter文件一同导入，以免报错|
 |Doki Doki Blue Skies|心跳文学部：青空|?|DDLC同人，待测试|
 |エスカノ ～ちょっとSな彼女は好きですか?～|我的抖S女友|?|待测试|
-|-HAPPY SAIN† SHEOL- ハッピーセイント・シェオル|HAPPY SAIN† SHEOL|?|待测试|
+|-HAPPY SAIN† SHEOL- ハッピーセイント・シェオル|HAPPY SAIN† SHEOL|✓|/|
 |Heart of the Woods|森灵之心|?|待测试|
 |her tears were my light|她的眼泪曾是我的光芒|?|待测试|
 |Highway Blossoms|花开公路|?|待测试|
@@ -30,7 +30,8 @@
 |Scarlet Defiance: The Wall Between Us|血色逆旅：我们之间的高墙|?|待测试|
 |Stay! Stay! Democratic People's Republic of Korea!|朝鲜之旅|?|待测试，测试的话将军会奖励我吧？(doge)|
 |てんぷれっ!! Present From Angel|恋因天赐!! Present From Angel|✓|/|
-|つい・ゆり ～おかあさんにはナイショだよ～|双生百合~要对妈妈保密哦~|✓|已修复兼容性问题，支持在8.5.4.4及以上版本运行|
+|となりに彼女のいる幸せ ～Curious Queen～|身边有她，很幸福 ~ Curious Queen ~|✓|Ren'Py移植版|
+|つい・ゆり ～おかあさんにはナイショだよ～|双生百合 ~ 要对妈妈保密哦 ~|✓|已修复兼容性问题，支持在8.5.4.4及以上版本运行|
 |夏末白夜|/|?|待测试|
 |夏日口袋：夏日绚烂之中|/|?|《夏日口袋》同人，待测试|
 |小小的身影，重叠的内心|小さな影、重なる心|✓|steam免费入库|
@@ -40,6 +41,6 @@
 |やはりゲームでも俺の青春ラブコメはまちがっている。|果然游戏里我的青春恋爱物语也有问题。|?|Ren'Py移植版，待测试|
 |やはりゲームでも俺の青春ラブコメはまちがっている。続|果然游戏里我的青春恋爱物语也有问题。续|?|Ren'Py移植版，待测试|
 |病めども恋慕は恋慕足る|Yamedomo Renbo wa Renbo Taru|?|待测试|
-|여름의 끝에 피는 꽃|夏末盛开的花|?|待测试|
-|枝江往事|/|?|A-SOUL二创同人作，steam免费入库。待测试|
+|여름의 끝에 피는 꽃|夏末盛开的花|✓|推荐|
+|枝江往事|/|✓|A-SOUL二创同人作，steam免费入库。已修复无法点击的问题|
 |只属于「她与花」的往日|The Bygone Days of Her and the Flowers|✓|同人，免费开源。下载地址：https://github.com/luern0313/The-Bygone-Days-of-Her-and-the-Flowers/releases|
