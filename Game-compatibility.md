@@ -11,9 +11,10 @@
 |エスカノ ～ちょっとSな彼女は好きですか?～|我的抖S女友|?|待测试|
 |-HAPPY SAIN† SHEOL- ハッピーセイント・シェオル|HAPPY SAIN† SHEOL|✓|/|
 |Heart of the Woods|森灵之心|?|待测试|
-|her tears were my light|她的眼泪曾是我的光芒|?|待测试|
+|her tears were my light|她的眼泪曾是我的光芒|✓|/|
 |Highway Blossoms|花开公路|?|待测试|
 |Highway Blossoms: Next Exit|花开公路：下一站出口|?|待测试|
+|向日葵の教会と長い夏休み|向日葵的教会与漫长的暑假|✓|/|
 |保健室のセンセーと小悪魔な会長|保健室的老师与小恶魔般的会长|✓|Ren'Py移植版|
 |候鸟|Migrant Bird|✓|/|
 |いつかのメモラージョ ～ことのはアムリラート～|不知何时的memoraĵo|✓|游玩前先推前作：恋语 Juliamo -amrilata lingvo-|
@@ -21,12 +22,13 @@
 |缶詰少女ノ終末世界 ～アナザー八乙女華江編～|罐头少女的终末世界 ～Another 八乙女华江篇～|✓|Ren'Py移植版|
 |きみはね|君羽|✓|推荐玩steam板|
 |ことのはアムリラート|恋语 Juliamo -amrilata lingvo-|✓|已修复兼容性问题。续作（不知何时的memoraĵo）也要推，故事观更完整|
+|恋する気持ちのかさねかた|千层恋心|✓|/|
 |毎日キスしてロリータ|每日亲吻洛丽塔|✓|/|
 |孟德大小姐与自爆少年|/|?|待测试|
 |夏空のペルセウス|夏空的英仙座|?|待测试|
 |屋上の百合霊さん|天台上的百合灵|?|待测试|
 |ランジェリーズ|LingerieS|✓|/|
-|如梦金色雪|Dreamy Golden Snow|?|待测试|
+|如梦金色雪|Dreamy Golden Snow|✓|/|
 |Scarlet Defiance: The Wall Between Us|血色逆旅：我们之间的高墙|?|待测试|
 |Stay! Stay! Democratic People's Republic of Korea!|朝鲜之旅|?|待测试，测试的话将军会奖励我吧？(doge)|
 |てんぷれっ!! Present From Angel|恋因天赐!! Present From Angel|✓|/|
